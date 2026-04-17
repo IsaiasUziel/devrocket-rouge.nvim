@@ -4,6 +4,16 @@ A custom Neovim colorscheme inspired by [Rouge Theme for VS Code](https://github
 
 This variant keeps Rouge's cozy, flushed personality while adapting contrast, explorers, git indicators, and search highlights for Neovim workflows.
 
+## Screenshots
+
+![devrocket-rouge — editor with file tree and WhichKey](screenshots/screenshot.png)
+
+> Editor view with Neo-tree file explorer and WhichKey overlay
+
+![devrocket-rouge — file finder](screenshots/screenshot-find.png)
+
+> Snacks file picker with live preview
+
 ## Inspiration
 
 - Original theme: [josefaidt/rouge-theme](https://github.com/josefaidt/rouge-theme)
